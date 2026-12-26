@@ -1,0 +1,173 @@
+
+.workload-form {
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e5ede7;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(35, 92, 71, 0.06);
+}
+
+.form-intro {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.form-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #218b70;
+  background: #eaf6ef;
+  border-radius: 12px;
+}
+
+.form-intro h3 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.form-intro p {
+  margin: 0;
+  color: #89958f;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.field label {
+  color: #40504a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  border: 1px solid #e0e9e2;
+  border-radius: 8px;
+  background: #fcfdfb;
+  color: #34413d;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #269b7d;
+  box-shadow: 0 0 0 3px rgba(38, 155, 125, 0.1);
+}
+
+.form-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 28px 0;
+  padding: 14px;
+  border-radius: 9px;
+  background: #f0f7f2;
+  color: #218b70;
+}
+
+.form-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.form-note p {
+  margin: 0;
+  color: #657b70;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.calculate-button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  border: none;
+  border-radius: 9px;
+  background: #218b70;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.calculate-button:hover {
+  background: #176e58;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .workload-form {
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+}
+
+.commitment-option {
+  grid-column: 1 / -1;
+  padding: 16px;
+  border: 1px solid #dce8e3;
+  border-radius: 12px;
+  background: #f5faf7;
+}
+
+.commitment-option label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.commitment-option input {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: #16866a;
+  cursor: pointer;
+}
+
+.commitment-option span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.commitment-option strong {
+  color: #183c32;
+  font-size: 14px;
+}
+
+.commitment-option small {
+  color: #64766f;
+  font-size: 12px;
+  line-height: 1.6;
+}
+

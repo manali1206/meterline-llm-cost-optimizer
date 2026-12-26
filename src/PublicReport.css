@@ -1,0 +1,148 @@
+
+.public-report-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px 24px;
+  color: #202b25;
+  font-family: inherit;
+}
+
+.public-report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e5eae6;
+}
+
+.public-report-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #183c2b;
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.public-report-logo {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #dff3e5;
+  color: #16834a;
+}
+
+.public-report-header > span,
+.public-report-tag {
+  color: #16834a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.public-report-intro {
+  padding: 45px 0 25px;
+}
+
+.public-report-intro h1 {
+  margin: 12px 0;
+  font-size: clamp(28px, 5vw, 42px);
+}
+
+.public-report-intro p,
+.public-report-intro small {
+  color: #68756c;
+}
+
+.public-report-card {
+  margin: 20px 0;
+  padding: 26px;
+  border: 1px solid #e5eae6;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.public-report-card h2 {
+  margin: 0 0 22px;
+  font-size: 21px;
+}
+
+.public-report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.public-report-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.public-report-grid span {
+  color: #68756c;
+  font-size: 13px;
+}
+
+.public-report-grid strong {
+  overflow-wrap: anywhere;
+  font-size: 17px;
+}
+
+.public-report-table-wrap {
+  overflow-x: auto;
+}
+
+.public-report-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.public-report-table th,
+.public-report-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #e5eae6;
+  white-space: nowrap;
+}
+
+.public-report-table th {
+  color: #68756c;
+  font-size: 13px;
+}
+
+.public-report-footer {
+  padding: 30px 0;
+  color: #68756c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.public-report-footer a,
+.public-report-page > a {
+  color: #16834a;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .public-report-page {
+    padding: 22px 15px;
+  }
+
+  .public-report-card {
+    padding: 19px;
+  }
+
+  .public-report-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .public-report-header {
+    align-items: flex-start;
+  }
+}
