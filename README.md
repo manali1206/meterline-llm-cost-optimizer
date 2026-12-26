@@ -1,47 +1,38 @@
-
 # Meterline – LLM Cost Optimizer
 
-Meterline is an AI-powered LLM cost optimization platform that helps businesses estimate their monthly LLM API expenses and identify opportunities to reduce costs without significantly affecting response quality.
+Meterline helps developers and businesses estimate LLM API expenses, compare models, and explore cost-saving opportunities.
 
 ## Features
-
-- **Manual Workload Calculator:** Enter provider, model, monthly requests, input/output tokens, and workload settings.
-- **AI Workload Analyzer:** Convert plain-English workload descriptions into structured workload configurations.
-- **Cost Optimization:** Compare model costs and estimate savings through model switching, prompt caching, batch processing, and committed capacity assumptions.
-- **Model Comparison:** Compare available models and their estimated monthly costs.
-- **Lead Capture:** Save interested users' information securely.
-- **Public Reports:** Generate shareable optimization reports without requiring viewers to log in.
-- **Workload Persistence:** Retain workload information across page refreshes.
+- Manual LLM workload calculator
+- AI workload analysis using Groq
+- Model cost comparison
+- Caching and batch optimization estimates
+- Supabase lead capture
+- Shareable public reports
+- Workload persistence
 
 ## Tech Stack
+- React, TypeScript, Vite
+- Node.js, Express
+- Supabase
+- Groq API
+- Zod, Vitest, ESLint
+- GitHub Actions
 
-- Frontend: React, TypeScript, Vite
-- Backend: Node.js, Express
-- Database: Supabase
-- AI: Groq API
-- Testing: Vitest
-- Code Quality: ESLint
+## Quick Start
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 20 or later
-- npm
-- Supabase project
-- Groq API key
+### Requirements
+Node.js 20+, npm, Groq API key and Supabase credentials.
 
 ### Installation
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd llm-cost-optimizer
+git clone https://github.com/manali1206/meterline-llm-cost-optimizer.git
+cd meterline-llm-cost-optimizer
 npm install
 ```
 
-### Environment Variables
-
-Create a `.env` file in the project root:
+Create `.env`:
 
 ```env
 PORT=5000
@@ -50,83 +41,59 @@ SUPABASE_URL=your_supabase_project_url
 SUPABASE_SECRET_KEY=your_supabase_secret_key
 ```
 
-Create `.env.local` for the frontend:
+Create `.env.local`:
 
 ```env
 VITE_API_URL=http://localhost:5000
 ```
 
-Never commit actual API keys or secret credentials.
+### Run
 
-### Run the Application
-
-Start the backend:
+Backend:
 
 ```bash
 npm run server
 ```
 
-Start the frontend in another terminal:
+Frontend in another terminal:
 
 ```bash
 npm run dev
 ```
 
-Open `http://localhost:5173`.
+Open http://localhost:5173.
 
 ## Quality Checks
 
-Run lint:
-
 ```bash
 npm run lint
-```
-
-Run tests:
-
-```bash
 npm run test -- --run
-```
-
-Build for production:
-
-```bash
 npm run build
 ```
 
-Current test result: 14 tests passed.
+Previously verified: 14 tests passed, lint passed, production build passed.
 
-## Project Structure
+## Documentation
+- ARCHITECTURE.md
+- BUILD_LOG.md
+- RETRO.md
+- TESTS.md
+- PROMPTS.md
+- MODEL_TIERS.md
+- PRICING_SOURCES.md
+- GTM.md
+- UNIT_ECONOMICS.md
+- CUSTOMER_CONVERSATIONS.md
+- LANDING_COPY.md
+- METRICS.md
 
-```text
-llm-cost-optimizer/
-├── public/
-├── server/
-│   ├── index.js
-│   ├── validation.js
-│   └── validation.test.js
-├── src/
-│   ├── AIIntake.tsx
-│   ├── App.tsx
-│   ├── PublicReport.tsx
-│   ├── WorkloadForm.tsx
-│   ├── costEngine.ts
-│   └── costEngine.test.ts
-├── .env.example
-├── package.json
-└── README.md
-```
+## Screenshots
+Application screenshots to be added before final submission.
 
 ## Project Links
+- GitHub: https://github.com/manali1206/meterline-llm-cost-optimizer
+- Live Demo: To be added after deployment.
+- Demo Video: To be added.
 
-- Live Demo: [ADD DEPLOYED URL]
-- GitHub Repository: [ADD GITHUB URL]
-- Demo Video: [ADD VIDEO URL]
-
-## Important Notes
-
-Cost estimates are based on configured model pricing and optimization assumptions. Actual provider billing may vary. Verify current provider pricing before making purchasing decisions.
-
-## Author
-
-Developed as an LLM Cost Optimizer project.
+## Pricing Disclaimer
+Estimates use configured model pricing and assumptions. Actual provider billing may vary. Verify official pricing before making purchasing decisions.
